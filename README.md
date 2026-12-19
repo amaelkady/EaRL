@@ -2,7 +2,7 @@
 
 <p align="center">
   <img width="500" src="misc\Screenshot.png" alt="EaRL Main Console">
-  <img width="800" src="misc\EaRLvisulization-gif.gif" alt="EaRL Visualization">
+  <img width="600" src="misc\EaRLvisulization-gif.gif" alt="EaRL Visualization">
 </p>
 
 ## EaRL
