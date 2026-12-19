@@ -1,4 +1,4 @@
-# *You can now run EaRL in your browser through the [web app](https://amaelkady.github.io/earl-web-app/index.html) version*
+# *You can now run EaRL in your [browser](https://amaelkady.github.io/earl-web-app/index.html)*
 
 <p align="center">
   <img width="500" src="misc\Screenshot.png" alt="EaRL Main Console">
@@ -11,6 +11,8 @@ EaRL is an open source MATLAB-based platform/software for earthquake risk, loss 
 --> Curent source code:                   v1.2505
 
 --> Curent compiled installer executable: v2.2610 (**NEW RELEASE WITH DOWNTIME COMPUTATION**)
+
+--> The [web app version](https://amaelkady.github.io/earl-web-app/index.html) is recommended as it much faster and includes advanced visualisations. 
 
 --> Video tutorials on this YouTube [playlist](https://www.youtube.com/playlist?list=PLz_XdUL-6Y_nbmyXU7Pcdg_XDwvwgGXjF)
 
